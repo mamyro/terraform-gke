@@ -1,0 +1,33 @@
+# Terraform local files
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform plan files
+*.tfplan
+.terraform.tfstate.lock.info
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+application_default_credentials.json
+secrets.yaml
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
