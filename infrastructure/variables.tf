@@ -16,3 +16,47 @@ variable "zone" {
   type        = string
 }
 
+variable "public_subnet" {
+  description = "the name of the public subnet"
+  type        = string
+}
+
+variable "public_subnet_cidr" {
+  description = "the CIDR range of the public subnet"
+  type        = string
+}
+
+variable "private_subnet" {
+  description = "the name of the private subnet"
+  type        = string
+}
+
+variable "private_subnet_cidr" {
+  description = "the CIDR range of the private subnet"
+  type        = string
+}
+
+variable "pods_range_name" {
+  description = "gke pods "
+  type        = string
+}
+
+variable "pods_cidr" {
+  description = "gke pods "
+  type        = string
+}
+
+variable "services_range_name" {
+  description = "gke services "
+  type        = string
+}
+
+variable "services_cidr" {
+  description = "gke services "
+  type        = string
+}
+
+variable "router_name" {
+  description = "the name of the router"
+  type        = string
+}
