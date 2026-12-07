@@ -80,3 +80,13 @@ variable "gke_service_account_email" {
   description = "the service account email for GKE nodes"
   type        = string
 }
+
+variable "cluster_name" {
+  description = "the name of the GKE cluster"
+  type        = string
+}
+
+variable "authorized_networks_cidr" {
+  description = "the CIDR range of the authorized networks"
+  type        = string
+}
