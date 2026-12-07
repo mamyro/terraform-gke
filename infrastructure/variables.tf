@@ -60,3 +60,14 @@ variable "router_name" {
   description = "the name of the router"
   type        = string
 }
+
+variable "nat_name" {
+  description = "the name of the NAT"
+  type        = string
+}
+
+variable "subnetwork_name" {
+  description = "the name of te subnetwork"
+  type        = string
+}
+
