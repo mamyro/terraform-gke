@@ -71,3 +71,12 @@ variable "subnetwork_name" {
   type        = string
 }
 
+variable "gke_service_account_id" {
+  description = "the service account ID for GKE nodes"
+  type        = string
+}
+
+variable "gke_service_account_email" {
+  description = "the service account email for GKE nodes"
+  type        = string
+}
