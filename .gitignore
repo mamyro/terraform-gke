@@ -31,3 +31,7 @@ secrets.yaml
 # IDE
 .vscode/
 .idea/
+
+# Terraform execution logs
+logs/
+*.log
