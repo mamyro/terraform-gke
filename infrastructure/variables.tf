@@ -105,3 +105,8 @@ variable "machine_type" {
   description = "the machine type for GKE nodes"
   type        = string
 }
+
+variable "repository_id" {
+  description = "the name of the Artifact Registry repository"
+  type        = string
+}
