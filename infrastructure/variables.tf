@@ -90,3 +90,18 @@ variable "authorized_networks_cidr" {
   description = "the CIDR range of the authorized networks"
   type        = string
 }
+
+variable "node_pool_name" {
+  description = "the name of GKE node pool"
+  type        = string
+}
+
+variable "node_count" {
+  description = "the number of nodes in the GKE node pool"
+  type        = number
+}
+
+variable "machine_type" {
+  description = "the machine type for GKE nodes"
+  type        = string
+}
