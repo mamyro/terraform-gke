@@ -14,14 +14,14 @@ resource "google_container_node_pool" "general" {
     enable_private_nodes = true
   }
 
-  depends_on = [google_compute_router_nat.nat, google_project_iam_member.gke_nodes]
+  depends_on = [google_compute_router_nat.nat]
 
   node_config {
     machine_type    = var.machine_type
     disk_size_gb    = 30
     disk_type       = "pd-balanced"
     image_type      = "COS_CONTAINERD"
-    service_account = google_service_account.gke_nodes.email
+    service_account = data.google_service_account.gke_nodes.email
     oauth_scopes = [
       "https://www.googleapis.com/auth/cloud-platform"
     ]

@@ -66,18 +66,8 @@ variable "nat_name" {
   type        = string
 }
 
-variable "subnetwork_name" {
-  description = "the name of te subnetwork"
-  type        = string
-}
-
 variable "gke_service_account_id" {
   description = "the service account ID for GKE nodes"
-  type        = string
-}
-
-variable "gke_service_account_email" {
-  description = "the service account email for GKE nodes"
   type        = string
 }
 
@@ -106,7 +96,3 @@ variable "machine_type" {
   type        = string
 }
 
-variable "repository_id" {
-  description = "the name of the Artifact Registry repository"
-  type        = string
-}

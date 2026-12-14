@@ -8,10 +8,6 @@ resource "google_container_cluster" "gke" {
 
   deletion_protection = false
 
-  depends_on = [
-    google_project_service.apis["container.googleapis.com"],
-  ]
-
   ip_allocation_policy {
     cluster_secondary_range_name  = var.pods_range_name
     services_secondary_range_name = var.services_range_name
